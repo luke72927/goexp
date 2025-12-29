@@ -1,0 +1,11 @@
+pkg/
+etc/cert/
+etc/id/
+run/
+fs/
+db/
+log/
+mntn/
+compose.yaml
+.gitconfig
+README.md
